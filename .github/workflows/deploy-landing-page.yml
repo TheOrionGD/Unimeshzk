@@ -1,4 +1,4 @@
-name: Deploy Connify Landing Page to GitHub Pages
+name: Deploy Unimeshzk Landing Page to GitHub Pages
 
 on:
   push:

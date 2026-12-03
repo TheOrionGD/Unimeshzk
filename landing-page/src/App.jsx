@@ -89,7 +89,7 @@ export default function App() {
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
               <FileText size={22} color="#e11d48" />
-              <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#0f172a' }}>Connify Changelog</h3>
+              <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#0f172a' }}>Unimeshzk Changelog</h3>
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', fontSize: '0.85rem' }}>
@@ -175,13 +175,13 @@ export default function App() {
 
             <div style={{ fontSize: '0.85rem', color: '#475569', lineHeight: 1.65, display: 'flex', flexDirection: 'column', gap: '14px' }}>
               <p>
-                Connify operates on a <strong>zero-knowledge proximity model</strong>. We believe your physical coordinates belong to you, not to ad brokers or cloud servers.
+                Unimeshzk operates on a <strong>zero-knowledge proximity model</strong>. We believe your physical coordinates belong to you, not to ad brokers or cloud servers.
               </p>
               <p>
                 <strong>1. No Permanent Coordinate Tracking:</strong> Locations are blinded into 9-cell spatial grids using SHARP Galois Field arithmetic. Raw GPS coordinates are never stored in our MongoDB Atlas cluster.
               </p>
               <p>
-                <strong>2. Zero Third-Party Advertising:</strong> Connify does not integrate AdMob, Meta Audience Network, or any behavioral analytics tracking SDKs.
+                <strong>2. Zero Third-Party Advertising:</strong> Unimeshzk does not integrate AdMob, Meta Audience Network, or any behavioral analytics tracking SDKs.
               </p>
               <p>
                 <strong>3. Immediate Data Purge:</strong> When an emergency episode concludes, temporary peer JIT tokens are revoked, and all ephemeral session records are purged.
@@ -193,7 +193,7 @@ export default function App() {
               {/* Action Links */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '10px', paddingTop: '14px', borderTop: '1px solid #e2e8f0' }}>
                 <a
-                  href="https://sites.google.com/view/connifyprivacypolicy/home"
+                  href="https://sites.google.com/view/unimeshzkprivacypolicy/home"
                   target="_blank"
                   rel="noreferrer"
                   style={{

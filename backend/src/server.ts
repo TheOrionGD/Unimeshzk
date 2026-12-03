@@ -1,5 +1,5 @@
 /**
- * Connify Backend Server Entry Point
+ * Unimeshzk Backend Server Entry Point
  *
  * Startup Sequence:
  *  1. Validate environment variables (config/env)

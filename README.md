@@ -1,12 +1,12 @@
-# CONNIFY: Decentralized Zero-Knowledge Connection Protocol Between Strangers & Peer-to-Peer Community Mesh
+# UNIMESHZK: Decentralized Zero-Knowledge Connection Protocol Between Strangers & Peer-to-Peer Community Mesh
 
 > **Production System, Cryptographic Protocol & Full-Stack Monorepo Architectural Specification**  
-> **Repository Target**: `TheOrionGD/Connify-APP`  
-> **Core Mission**: *Connify is a decentralized zero-knowledge social protocol for initializing communication between two or more unknown persons (strangers) in physical proximity.*  
+> **Repository Target**: `TheOrionGD/Unimeshzk`  
+> **Core Mission**: *Unimeshzk is a decentralized zero-knowledge social protocol for initializing communication between two or more unknown persons (strangers) in physical proximity.*  
 > **Core Algorithm**: *Custom-invented **SHARP Protocol** (Syndrome-Based Error-Correction Spatial Matching Engine via Galois Field $\text{GF}(2^4)$ $\text{BCH}(15,7)$ Codes & 1024-bit Bloom Filters) - Specification & Source Code available in protocol specifications.*  
 > **Monorepo Workspaces**:
 > - `backend`: Fastify 5 + TypeScript + MongoDB (Prisma & Mongoose) + Socket.IO + Ed25519 / TweetNaCl
-> - `Connify`: React Native 0.86.0 + React 19 + TypeScript + Expo Metro (Android / iOS / Web) + Zustand 5 + Notifee + VisionCamera + Hardware Keypair Keystore
+> - `Unimeshzk`: React Native 0.86.0 + React 19 + TypeScript + Expo Metro (Android / iOS / Web) + Zustand 5 + Notifee + VisionCamera + Hardware Keypair Keystore
 > - `protocol`: SHARP Protocol (Galois Field $\text{GF}(2^4)$ $\text{BCH}(15,7)$ Spatial Matching Engine & Technical Specifications)
 
 ---
@@ -15,7 +15,7 @@
 1. [Core Philosophy & System Overview](#1-core-philosophy--system-overview)
    - [1.1 The Core Thesis: Safe Connection Between Strangers](#11-the-core-thesis-safe-connection-between-strangers)
    - [1.2 The Stranger Trust & Privacy-Accuracy Paradox](#12-the-stranger-trust--privacy-accuracy-paradox)
-   - [1.3 The Connify Architecture for Peer-to-Peer Connection](#13-the-connify-architecture-for-peer-to-peer-connection)
+   - [1.3 The Unimeshzk Architecture for Peer-to-Peer Connection](#13-the-unimeshzk-architecture-for-peer-to-peer-connection)
 2. [Monorepo Architectural Blueprint](#2-monorepo-architectural-blueprint)
 3. [Cryptographic Foundation: The SHARP Protocol](#3-cryptographic-foundation-the-sharp-protocol)
    - [3.1 Mathematical Mechanics of Zero-Knowledge Proximity](#31-mathematical-mechanics-of-zero-knowledge-proximity)
@@ -29,7 +29,7 @@
    - [5.2 Behavioral Risk & Anti-Luring Engine](#52-behavioral-risk--anti-luring-engine)
    - [5.3 Socket.IO Ephemeral Real-Time Mesh Architecture](#53-socketio-ephemeral-real-time-mesh-architecture)
    - [5.4 Hash-Chained Tamper-Evident Audit Ledger](#54-hash-chained-tamper-evident-audit-ledger)
-6. [Mobile & Multi-Platform Client Architecture (`Connify`)](#6-mobile--multi-platform-client-architecture-connify)
+6. [Mobile & Multi-Platform Client Architecture (`Unimeshzk`)](#6-mobile--multi-platform-client-architecture-unimeshzk)
    - [6.1 Native Hardware Modules & Keypair Derivation](#61-native-hardware-modules--keypair-derivation)
    - [6.2 State Management (Zustand Stores)](#62-state-management-zustand-stores)
    - [6.3 The 25 Operational Application Screens](#63-the-25-operational-application-screens)
@@ -59,15 +59,15 @@
 
 ### 1.1 The Core Thesis: Safe Connection Between Strangers
 
-At its core, **Connify is a decentralized protocol for connecting strangers in physical proximity**. 
+At its core, **Unimeshzk is a decentralized protocol for connecting strangers in physical proximity**. 
 
 In modern urban environments, thousands of human beings walk past each other every day, isolated by digital silos. When someone is stranded with a flat tire, searching for a lost child, navigating an unfamiliar neighborhood at night, seeking transport in an emergency, or facing an acute crisis, the fastest and most capable source of support is almost always a **nearby stranger**.
 
-However, reaching out to strangers in the real world is fraught with friction, distrust, and danger. Connify eliminates this barrier by building an **ad-hoc, zero-knowledge human mesh network**:
+However, reaching out to strangers in the real world is fraught with friction, distrust, and danger. Unimeshzk eliminates this barrier by building an **ad-hoc, zero-knowledge human mesh network**:
 
 ```
                        ┌─────────────────────────────────────────┐
-                       │           THE CONNIFY MESH              │
+                       │           THE UNIMESHZK MESH              │
                        │     (Connection Between Strangers)      │
                        └────────────────────┬────────────────────┘
                                             │
@@ -84,7 +84,7 @@ However, reaching out to strangers in the real world is fraught with friction, d
 └───────────────────────┘       └───────────────────────┘       └───────────────────────┘
 ```
 
-Connify enables two nearby strangers to:
+Unimeshzk enables two nearby strangers to:
 1. **Discover Each Other Without Disclosing Location**: Match within a local geographic radius without broadcasting raw coordinates to a central database or to potential stalkers.
 2. **Authenticate the Rendezvous Instantly**: Perform a zero-trust cryptographic QR handshake using hardware-bound Ed25519 keypairs.
 3. **Mint Just-In-Time (JIT) Trust Capsules**: Create short-lived, verifiable peer connections that grant temporary communication and coordination privileges without sharing phone numbers, real names, or permanent identities.
@@ -97,7 +97,7 @@ Connify enables two nearby strangers to:
 Connecting strangers in physical space presents two fundamental paradoxes:
 
 #### Paradox 1: The Stranger Trust Paradox (Anti-Luring & Safety)
-Without verifiable identity and behavioral evaluation, bad actors can exploit peer-to-peer networks to manufacture fake requests, luring well-meaning strangers into secluded or dangerous physical traps. Connify solves this through:
+Without verifiable identity and behavioral evaluation, bad actors can exploit peer-to-peer networks to manufacture fake requests, luring well-meaning strangers into secluded or dangerous physical traps. Unimeshzk solves this through:
 - **Hardware-Derived Ed25519 Node Identity**: Cryptographically locks identity to the device hardware keystore.
 - **Dynamic Behavioral Risk Engine**: Enforces velocity caps ($>2$ broadcasts in 10 minutes), requires mandatory emergency guardians on file, tracks resolution ratios, and applies reputation penalties.
 - **Bystander Witness Attestations**: Allows third-party bystanders to co-sign the physical encounter.
@@ -109,9 +109,9 @@ $$\text{SHA-256}(12.97159, 77.59456) \ne \text{SHA-256}(12.97163, 77.59460)$$
 
 ---
 
-### 1.3 The Connify Architecture for Peer-to-Peer Connection
+### 1.3 The Unimeshzk Architecture for Peer-to-Peer Connection
 
-Connify solves the privacy-accuracy paradox through an integrated mathematical and cryptographic pipeline:
+Unimeshzk solves the privacy-accuracy paradox through an integrated mathematical and cryptographic pipeline:
 - **Zero-Knowledge Proximity Discovery (The SHARP Protocol)**: Converts coordinates into a 9-cell spatial neighborhood, encodes them into a 1024-bit Bloom filter, and applies $\text{BCH}(15,7)$ error-correcting codes over Galois Field $\text{GF}(2^4)$ arithmetic. Clients transmit only parity syndromes and blinded hashes. Approaching responders use the parity bytes to mathematically correct sensor drift and reconstruct the spatial vector on their own device.
 - **Hardware-Derived Identity**: Mobile clients deterministically derive an Ed25519 public/private keypair and a 64-character SHA-256 device fingerprint using `DeviceInfo.getUniqueId()` and a persistent installation UUID. Keys are locked within Android Keystore / iOS Keychain.
 - **Just-In-Time (JIT) Trust Capsules**: Emergency and mutual aid access grants are minted as short-lived (2-hour TTL) Ed25519-signed JSON Web Signatures (JWS) via `jose`. The central server stores only the SHA-256 digest of the token; the bearer token never resides in the database.
@@ -127,7 +127,7 @@ Connify solves the privacy-accuracy paradox through an integrated mathematical a
 The codebase is organized as a high-performance monorepo:
 
 ```
-o:\PROJECTS\CONNIFY-APP\
+o:\PROJECTS\Unimeshzk\
 ├── backend/                       # Fastify 5 Zero-Trust Node.js Service
 │   ├── prisma/
 │   │   ├── migrations/            # Migration schema history
@@ -148,7 +148,7 @@ o:\PROJECTS\CONNIFY-APP\
 │   ├── package.json               # Backend dependencies (v3.7.5)
 │   └── tsconfig.json              # TypeScript compiler configuration
 │
-├── Connify/                       # React Native Multi-Platform Client (Android / iOS / Web)
+├── Unimeshzk/                       # React Native Multi-Platform Client (Android / iOS / Web)
 │   ├── android/                   # Native Android project, Gradle build system, ProGuard
 │   ├── ios/                       # Native iOS Xcode project & Podfile
 │   ├── assets/                    # Typography, imagery, Lottie, and sound assets
@@ -277,8 +277,8 @@ The backend service is powered by Fastify 5 and TypeScript, structured with sepa
 ```mermaid
 graph TD
     subgraph Client Requests
-        M[Connify React Native App]
-        W[Connify Expo Web App]
+        M[Unimeshzk React Native App]
+        W[Unimeshzk Expo Web App]
     end
 
     subgraph Fastify Gateway
@@ -612,12 +612,12 @@ Located in `backend/src/utils/audit.ts` and `backend/src/routes/admin.ts`:
 
 ---
 
-## 6. Mobile & Multi-Platform Client Architecture (`Connify`)
+## 6. Mobile & Multi-Platform Client Architecture (`Unimeshzk`)
 
 The client application is built on React Native 0.86.0 and React 19 with full cross-platform capabilities (Android, iOS, and Expo Web), utilizing Zustand for state management, React Navigation 7 for routing, and native hardware integrations.
 
 ### 6.1 Native Hardware Modules & Keypair Derivation
-- **Hardware Keystore Binding (`react-native-keychain`)**: Securely stores the derived Ed25519 keypair within Android Keystore or iOS Keychain under service name `'connify.ed25519.keypair'`, protected by `Keychain.ACCESSIBLE.WHEN_UNLOCKED_THIS_DEVICE_ONLY`.
+- **Hardware Keystore Binding (`react-native-keychain`)**: Securely stores the derived Ed25519 keypair within Android Keystore or iOS Keychain under service name `'unimeshzk.ed25519.keypair'`, protected by `Keychain.ACCESSIBLE.WHEN_UNLOCKED_THIS_DEVICE_ONLY`.
 - **Biometric Sensors (`react-native-biometrics`)**: Prompts Touch ID, Face ID, or Android BiometricPrompt prior to high-stakes actions like broadcasting distress signals or accepting rescue tasks.
 - **Vision Camera (`react-native-vision-camera`)**: Drives the viewfinder in `HandshakeScreen.tsx` for real-time QR code scanning with ML Kit barcode recognition fallback.
 - **Geolocation Provider (`react-native-geolocation-service`)**: Interfaces with native Android LocationServices and iOS CoreLocation providers for high-accuracy positioning.
@@ -732,7 +732,7 @@ Navigation Architecture
 ---
 
 ### 6.4 The 22 Peer Request & Assistance Categories
-Defined in `Connify/src/screens/Requester/CreateRequestScreen.tsx`:
+Defined in `Unimeshzk/src/screens/Requester/CreateRequestScreen.tsx`:
 
 | Category Name | Icon Name | Description | Backend Mapped Category |
 | :--- | :--- | :--- | :--- |
@@ -762,8 +762,8 @@ Defined in `Connify/src/screens/Requester/CreateRequestScreen.tsx`:
 ---
 
 ### 6.5 Offline Resilience & Transaction Queue
-Implemented in `Connify/src/services/OfflineQueueService.ts` and `QueueHandlers.ts`:
-- **Storage Location**: Serialized to `AsyncStorage` under key `CONNIFY_OFFLINE_QUEUE`.
+Implemented in `Unimeshzk/src/services/OfflineQueueService.ts` and `QueueHandlers.ts`:
+- **Storage Location**: Serialized to `AsyncStorage` under key `UNIMESHZK_OFFLINE_QUEUE`.
 - **Item Lifecycle**: Items include `id`, `type`, `payload`, `createdAt`, and optional `maxAge` (e.g., 120,000 ms for episode creation drafts).
 - **Execution Strategy**:
   - Subscribes to `connectivityService`.
@@ -781,7 +781,7 @@ Implemented in `Connify/src/services/OfflineQueueService.ts` and `QueueHandlers.
   Five minutes after an emergency episode is marked resolved, the system triggers `NotificationService.notifyWellnessCheckPrompt()` prompting the user to confirm they remain safe.
 
 ### 6.7 Android Home & Lock Screen Widget Integration
-Implemented in `Connify/src/widgets/widgetBridge.ts` and `widgetSyncService.ts`:
+Implemented in `Unimeshzk/src/widgets/widgetBridge.ts` and `widgetSyncService.ts`:
 - **Native Data Bridge**: Transmits atomic state snapshots (`isActiveEpisode`, `status`, `timeLeft`, `trustScore`, `unreadMessages`) to native Android AppWidget providers.
 - **1-Tap Widget SOS Action**: Allows users to trigger immediate distress broadcasts directly from their Android home screen without unlocking and navigating the UI.
 
@@ -790,7 +790,7 @@ Implemented in `Connify/src/widgets/widgetBridge.ts` and `widgetSyncService.ts`:
 ## 7. Auxiliary Utilities & Engine Systems
 
 ### 7.1 AI Hazard Cross-Verification Service
-Located in `Connify/src/services/aiHazardService.ts`, this service evaluates user-reported safety hazards:
+Located in `Unimeshzk/src/services/aiHazardService.ts`, this service evaluates user-reported safety hazards:
 - Calculates Haversine distances between current user coordinates and known danger spots:
   $$d = 2R \cdot \arcsin\left(\sqrt{\sin^2\left(\frac{\Delta\phi}{2}\right) + \cos(\phi_1)\cos(\phi_2)\sin^2\left(\frac{\Delta\lambda}{2}\right)}\right)$$
 - Evaluates category strings and descriptions:
@@ -799,21 +799,21 @@ Located in `Connify/src/services/aiHazardService.ts`, this service evaluates use
   - Other reports receive a `USER_REPORTED_ONLY` status until confirmed by 5 or more community witnesses, which elevates them to `COMMUNITY_ATTESTED`.
 
 ### 7.2 Standardized Emergency SMS Formatter
-Located in `Connify/src/utils/smsFormatter.ts`, this utility compiles offline cellular SMS messages with 5 standardized components:
+Located in `Unimeshzk/src/utils/smsFormatter.ts`, this utility compiles offline cellular SMS messages with 5 standardized components:
 ```
 [EMERGENCY SAFETY ALERT]
 User: Elena Vance
 Relationship: Primary Guardian
-Reason: Emergency distress signal triggered from Connify Safety app
+Reason: Emergency distress signal triggered from Unimeshzk Safety app
 Last Location: Lat 12.97159, Lng 77.59456
 Map Link: https://maps.google.com/?q=12.97159,77.59456
 ```
 
 ### 7.3 Cryptographic Incident Audit Report Generator
-Located in `Connify/src/utils/reportGenerator.ts`, this generator produces a formatted audit record upon incident completion:
+Located in `Unimeshzk/src/utils/reportGenerator.ts`, this generator produces a formatted audit record upon incident completion:
 ```
 ====================================================
-         CONNIFY EMERGENCY INCIDENT AUDIT REPORT          
+         UNIMESHZK EMERGENCY INCIDENT AUDIT REPORT          
 ====================================================
 Generated On      : 2026-09-07, 14:15:00
 Incident ID       : ep-67c8a1b2c3d4e5f60718293a
@@ -857,7 +857,7 @@ Data Retention    : This local audit record is encrypted on-device. All server-s
 ## 8. Development Workflow & Environment Configuration
 
 ### 8.1 Prerequisites & Tooling
-- **Node.js**: $\ge 22.11.0$ (Required by `Connify/package.json` engines).
+- **Node.js**: $\ge 22.11.0$ (Required by `Unimeshzk/package.json` engines).
 - **Package Managers**: `npm` (v10+).
 - **Database**: MongoDB instance (local or MongoDB Atlas connection string).
 - **Android Development**: Android Studio (SDK Platform 35, Build-Tools 35.0.0, NDK), JDK 17.
@@ -868,7 +868,7 @@ Data Retention    : This local audit record is encrypted on-device. All server-s
 #### Backend (`backend/.env`)
 ```env
 # MongoDB Connection String
-DATABASE_URL="mongodb://localhost:27017/Connify"
+DATABASE_URL="mongodb://localhost:27017/Unimeshzk"
 
 # Server Port and Environment
 PORT=5000
@@ -880,14 +880,14 @@ JWT_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----"
 JWT_PUBLIC_KEY="-----BEGIN PUBLIC KEY-----\n...\n-----END PUBLIC KEY-----"
 
 # Firebase Admin SDK Service Account (Single-line JSON string)
-FIREBASE_SERVICE_ACCOUNT_KEY='{"type":"service_account","project_id":"connify-app",...}'
+FIREBASE_SERVICE_ACCOUNT_KEY='{"type":"service_account","project_id":"Unimeshzk",...}'
 
 # Brevo API Key for Email OTP and Watchdog Guardian Alerts
 BREVO_API_KEY="xkeysib-..."
-SMTP_USER="alerts@connify.app"
+SMTP_USER="alerts@unimeshzk.app"
 ```
 
-#### Mobile Client (`Connify/.env`)
+#### Mobile Client (`Unimeshzk/.env`)
 ```env
 # URL pointing to the running backend service
 API_BASE_URL=http://10.0.2.2:5000   # Android Emulator host loopback
@@ -900,8 +900,8 @@ API_BASE_URL=http://10.0.2.2:5000   # Android Emulator host loopback
 
 #### 1. Repository Setup
 ```bash
-git clone https://github.com/TheOrionGD/Connify-APP.git
-cd Connify-APP
+git clone https://github.com/TheOrionGD/Unimeshzk.git
+cd Unimeshzk
 ```
 
 #### 2. Backend Initialization
@@ -913,7 +913,7 @@ npm run prisma:generate
 
 #### 3. Mobile & Multi-Platform Client Initialization
 ```bash
-cd ../Connify
+cd ../Unimeshzk
 npm install
 # Postinstall automatically applies patches via patch-package
 ```
@@ -937,19 +937,19 @@ npm run dev
 
 *Start React Native Metro Bundler*:
 ```bash
-cd Connify
+cd Unimeshzk
 npm start
 ```
 
 *Launch Android Application*:
 ```bash
-cd Connify
+cd Unimeshzk
 npm run android
 ```
 
 *Launch Web Version (Expo Web)*:
 ```bash
-cd Connify
+cd Unimeshzk
 npm run web
 ```
 
@@ -979,7 +979,7 @@ npm run test:all
 ### 9.2 Mobile & Client Test Suites
 Executed using Jest:
 ```bash
-cd Connify
+cd Unimeshzk
 npm test
 ```
 
@@ -1000,35 +1000,35 @@ npm test
 
 ## 10. Release Engineering & Version Synchronization
 
-Monorepo versioning is managed through `Connify/bump_version.js`.
+Monorepo versioning is managed through `Unimeshzk/bump_version.js`.
 
 ### 10.1 Version Synchronization Script
 ```bash
-cd Connify
+cd Unimeshzk
 npm run bump:patch   # e.g., 3.7.5 -> 3.7.6
 npm run bump:minor   # e.g., 3.7.5 -> 3.8.0
 npm run bump:major   # e.g., 3.7.5 -> 4.0.0
 ```
 This script updates four configuration files simultaneously:
-1. `Connify/package.json` (`version`)
-2. `Connify/app.json` (`expo.version`, `version`)
+1. `Unimeshzk/package.json` (`version`)
+2. `Unimeshzk/app.json` (`expo.version`, `version`)
 3. `backend/package.json` (`version`)
-4. `Connify/android/app/build.gradle` (increments `versionCode`, updates `versionName`)
+4. `Unimeshzk/android/app/build.gradle` (increments `versionCode`, updates `versionName`)
 
 ### 10.2 Compiling Android Production Releases
 
 **Build Release APK**:
 ```bash
-cd Connify
+cd Unimeshzk
 npm run build:android-apk
-# Outputs: Connify/android/app/build/outputs/apk/release/app-release.apk
+# Outputs: Unimeshzk/android/app/build/outputs/apk/release/app-release.apk
 ```
 
 **Build Android App Bundle (AAB for Google Play)**:
 ```bash
-cd Connify
+cd Unimeshzk
 npm run build:android-bundle
-# Outputs: Connify/android/app/build/outputs/bundle/release/app-release.aab
+# Outputs: Unimeshzk/android/app/build/outputs/bundle/release/app-release.aab
 ```
 
 ---
@@ -1068,7 +1068,7 @@ The codebase satisfies **Google Play Console Data Safety** policies and **Apple 
 - `firebase-admin` (^14.1.0): Firebase Admin SDK for authentication and push notifications.
 - `zod` (^4.4.3): Schema validation for environment and API payloads.
 
-### Mobile & Multi-Platform Dependencies (`Connify/package.json`)
+### Mobile & Multi-Platform Dependencies (`Unimeshzk/package.json`)
 - `react` (19.2.3) / `react-native` (0.86.0): Core mobile UI framework.
 - `expo` (^57.0.13) / `react-native-web` (^0.21.2): Multi-platform web & Metro runtime.
 - `@react-navigation/native` (^7.0.14), `@react-navigation/bottom-tabs` (^7.2.0), `@react-navigation/native-stack` (^7.2.0): Routing and navigation.
@@ -1088,4 +1088,4 @@ The codebase satisfies **Google Play Console Data Safety** policies and **Apple 
 
 ## 13. License
 
-Distributed under the MIT License. See [LICENSE](file:///o:/PROJECTS/CONNIFY-APP/LICENSE) for full legal text.
+Distributed under the MIT License. See [LICENSE](file:///o:/PROJECTS/Unimeshzk/LICENSE) for full legal text.

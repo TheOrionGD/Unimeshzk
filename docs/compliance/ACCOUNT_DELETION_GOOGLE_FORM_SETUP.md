@@ -1,4 +1,4 @@
-# Connify - Account Deletion Google Form Setup Guide
+# Unimeshzk - Account Deletion Google Form Setup Guide
 
 Use the data below to build your official **Google Form for Account Deletion Requests**. This form satisfies **Google Play Console Data Safety & Account Deletion Policy** and **Apple App Store Guideline 5.1.1(v)** requirements.
 https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC_4IDjllhDg/viewform
@@ -6,9 +6,9 @@ https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC
 
 ## Form Header Configuration
 
-- **Form Title**: `Connify — Account & Data Deletion Request`
+- **Form Title**: `Unimeshzk — Account & Data Deletion Request`
 - **Form Description**:  
-  > Use this form to request permanent deletion of your **Connify** account, personal profile data, emergency guardian contacts, medical notes, and associated incident telemetry. In accordance with Google Play and App Store Data Safety requirements, your data will be permanently wiped within 48 hours of verification.
+  > Use this form to request permanent deletion of your **Unimeshzk** account, personal profile data, emergency guardian contacts, medical notes, and associated incident telemetry. In accordance with Google Play and App Store Data Safety requirements, your data will be permanently wiped within 48 hours of verification.
 
 ---
 
@@ -16,14 +16,14 @@ https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC
 
 ### Question 1: Account Email Address
 - **Question Text**: `Registered Email Address`
-- **Help Text / Description**: `Enter the email address associated with your Connify account or Google OAuth sign-in.`
+- **Help Text / Description**: `Enter the email address associated with your Unimeshzk account or Google OAuth sign-in.`
 - **Question Type**: `Short answer`
 - **Response Validation**: `Text -> Email`
 - **Required**: `Yes`
 
 ### Question 2: Account Holder Name
 - **Question Text**: `Full Name`
-- **Help Text / Description**: `Enter your full name as registered in the Connify app profile.`
+- **Help Text / Description**: `Enter your full name as registered in the Unimeshzk app profile.`
 - **Question Type**: `Short answer`
 - **Required**: `Yes`
 
@@ -33,7 +33,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC
 - **Question Type**: `Short answer`
 - **Required**: `Yes`
 
-### Question 4: Connify Node Identity / UID (Optional)
+### Question 4: Unimeshzk Node Identity / UID (Optional)
 - **Question Text**: `Hardware Node Identity / Google UID (If known)`
 - **Help Text / Description**: `Found under Profile -> Google Account Information in the app (e.g. UID or Node Hex).`
 - **Question Type**: `Short answer`
@@ -43,7 +43,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC
 - **Question Text**: `Reason for Account Deletion`
 - **Question Type**: `Multiple choice`
 - **Options**:
-  - `I no longer use the Connify app`
+  - `I no longer use the Unimeshzk app`
   - `Privacy / Data collection concerns`
   - `Creating a new account`
   - `Temporary account removal`
@@ -66,7 +66,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC
 - **Question Text**: `Account Owner Confirmation`
 - **Question Type**: `Checkboxes`
 - **Options**:
-  - `I confirm that I am the authorized owner of this Connify account. I understand that account deletion is permanent, irreversible, and clears all emergency guardian links.`
+  - `I confirm that I am the authorized owner of this Unimeshzk account. I understand that account deletion is permanent, irreversible, and clears all emergency guardian links.`
 - **Required**: `Yes`
 
 ---
@@ -76,4 +76,4 @@ https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC
 1. **Collect email addresses**: `Enabled (Verified or Input)`
 2. **Send responders a copy of their response**: `Always`
 3. **Confirmation Message**:  
-   > *Thank you for your request. Your Connify account deletion request has been submitted successfully. Our privacy team will verify your request and permanently purge your account data within 24 to 48 hours. You will receive a confirmation email once complete.*
+   > *Thank you for your request. Your Unimeshzk account deletion request has been submitted successfully. Our privacy team will verify your request and permanently purge your account data within 24 to 48 hours. You will receive a confirmation email once complete.*

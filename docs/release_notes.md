@@ -1,6 +1,6 @@
-# 🚀 Connify v4.8.6 - Official Production Release
+# 🚀 Unimeshzk v4.8.6 - Official Production Release
 
-We are excited to announce **Connify v4.8.6**, introducing VoIP audio call service integration, enhanced real-time socket signaling for peer connection coordination, redesigned onboarding experience, Leaflet map tracking improvements, and full Google Play policy compliance for target SDK 36 (Android 15+).
+We are excited to announce **Unimeshzk v4.8.6**, introducing VoIP audio call service integration, enhanced real-time socket signaling for peer connection coordination, redesigned onboarding experience, Leaflet map tracking improvements, and full Google Play policy compliance for target SDK 36 (Android 15+).
 
 ---
 
@@ -58,5 +58,5 @@ We are excited to announce **Connify v4.8.6**, introducing VoIP audio call servi
 - **`app-release.aab`:** `6065D064C2B29E14E259787CAA2C6EF9A0D56EFD91976ACE326F2ACFE231BE39`
 
 #### Keystore Credentials
-- **Alias:** `connify-key`
+- **Alias:** `unimeshzk-key`
 - **Signature Algorithm:** 2048-bit RSA PKCS12

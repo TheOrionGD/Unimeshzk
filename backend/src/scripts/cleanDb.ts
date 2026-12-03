@@ -29,7 +29,7 @@ async function cleanDatabase() {
 
     // Firebase Auth user cleanup
     try {
-      const serviceAccountPath = path.join(__dirname, '..', '..', 'connify-2026-firebase-adminsdk-fbsvc-0ac0df4f28.json');
+      const serviceAccountPath = path.join(__dirname, '..', '..', 'unimeshzk-2026-firebase-adminsdk-fbsvc-0ac0df4f28.json');
       const serviceAccount = require(serviceAccountPath);
       if (getApps().length === 0) {
         initializeApp({

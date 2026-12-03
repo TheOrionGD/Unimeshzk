@@ -4,7 +4,7 @@
 
 Figure 3.1: High-Level Monorepo System Architecture Diagram
 Figure 3.2: SHARP Protocol Zero-Knowledge Proximity Handshake Sequence
-Figure 3.3: Use Case Diagram for Connify Mobile Platform
+Figure 3.3: Use Case Diagram for Unimeshzk Mobile Platform
 Figure 3.4: Level-0 Context Data Flow Diagram (DFD)
 Figure 3.5: Level-1 Detailed Data Flow Diagram (DFD)
 Figure 3.6: System Class Diagram (Frontend Stores, Services, and Backend Models)
@@ -194,8 +194,8 @@ This conventional model introduces severe privacy, security, and safety vulnerab
    different hash strings, breaking exact matching.
 
 To resolve this dilemma between spatial social utility and absolute privacy, this 
-project implements "Connify", a zero-knowledge spatial social and communication 
-initialization platform. Connify utilizes the SHARP Protocol (Syndrome-Based 
+project implements "Unimeshzk", a zero-knowledge spatial social and communication 
+initialization platform. Unimeshzk utilizes the SHARP Protocol (Syndrome-Based 
 Error-Correction Spatial Matching) to allow physically co-located strangers to 
 discover proximity and initiate secure communication handshakes without ever 
 transmitting raw location coordinates or exposing identity details to servers or 
@@ -284,7 +284,7 @@ following key limitations were identified:
 
 1.5 PROPOSED SYSTEM
 --------------------------------------------------------------------------------
-The proposed platform, Connify (Version 4.8.6), solves these limitations by 
+The proposed platform, Unimeshzk (Version 4.8.6), solves these limitations by 
 implementing a privacy-preserving zero-knowledge spatial social and communication 
 initialization engine based on the SHARP Protocol.
 
@@ -310,8 +310,8 @@ Key System Capabilities & Innovations:
 
 3. Production Google Play Store Deployment:
    - Officially released and publicly distributed on the Google Play Store under 
-     Package ID `com.connify` (Target SDK 36 / Android 15+).
-   - Direct Play Store Access Link: https://play.google.com/store/apps/details?id=com.connify
+     Package ID `com.unimeshzk` (Target SDK 36 / Android 15+).
+   - Direct Play Store Access Link: https://play.google.com/store/apps/details?id=com.unimeshzk
 
 4. Hardware-Backed Cryptographic Identity:
    - Passwordless identity model utilizing TweetNaCl Ed25519 digital signature keypairs 
@@ -351,7 +351,7 @@ Primary Objectives:
    discovery utilizing Galois Field GF(2^4) BCH error correction.
 2. To build a cross-platform mobile application in React Native / TypeScript 
    delivering spatial social communication initialization between strangers.
-3. To publish and deploy the production application on the Google Play Store (`com.connify`).
+3. To publish and deploy the production application on the Google Play Store (`com.unimeshzk`).
 4. To develop a high-performance backend infrastructure using Fastify, Prisma 
    ORM, and MongoDB providing REST and WebSocket communication services.
 5. To establish a hardware-backed cryptographic identity architecture completely 
@@ -380,14 +380,14 @@ Functional Scope:
   chat drawers.
 - Auxiliary personal safety suite: Timed Safety Guard, acoustic siren, fake call screen, 
   hazard reporting, and emergency contact dispatch.
-- Public distribution on Google Play Store (`com.connify`).
+- Public distribution on Google Play Store (`com.unimeshzk`).
 
 Target Operating Environment:
 - Mobile Client: Android (API level 24 / Android 7.0 to Target SDK 36 / Android 15+) 
   and iOS (iOS 14.0 and above) running React Native 0.86.0 and Expo 57.0.13.
 - Backend Server: Node.js runtime environment (v22.11.0 LTS), Fastify 5.10.0, 
   MongoDB instance (v6.0+), and Prisma ORM 6.4.1.
-- Production Play Store Listing: https://play.google.com/store/apps/details?id=com.connify
+- Production Play Store Listing: https://play.google.com/store/apps/details?id=com.unimeshzk
 
 System Boundaries:
 - Spatial discovery operates within a configurable radius (typically 100m to 1000m).
@@ -398,7 +398,7 @@ System Boundaries:
 1.8 ADVANTAGES OF THE PROPOSED SYSTEM
 --------------------------------------------------------------------------------
 1. Production Store Availability: Publicly published on the Google Play Store 
-   (`com.connify`), offering immediate user access and verified production deployment.
+   (`com.unimeshzk`), offering immediate user access and verified production deployment.
 2. Absolute Location Privacy: Centralized cloud servers never receive raw 
    latitude/longitude coordinates, rendering cloud location tracking impossible.
 3. Cryptographic Immunity to GPS Drift: BCH(15,7) error correction over GF(2^4) 
@@ -514,11 +514,11 @@ and resilient mobile networking.
 2.4 COMPARATIVE ANALYSIS OF EXISTING SOLUTIONS
 --------------------------------------------------------------------------------
 Table 2.1 presents a technical comparative analysis between existing social discovery 
-approaches and the proposed Connify platform.
+approaches and the proposed Unimeshzk platform.
 
 TABLE 2.1: COMPARATIVE ANALYSIS OF SPATIAL PROXIMITY & SOCIAL INITIALIZATION SYSTEMS
 ========================================================================================================================
-FEATURE / CRITERIA      CENTRALIZED GPS (TINDER/LIFE360) COARSE GEOFENCE (NEXTDOOR) BLE BEACONS (CONTACT TRACING) CONNIFY (SHARP PROTOCOL)
+FEATURE / CRITERIA      CENTRALIZED GPS (TINDER/LIFE360) COARSE GEOFENCE (NEXTDOOR) BLE BEACONS (CONTACT TRACING) UNIMESHZK (SHARP PROTOCOL)
 ========================================================================================================================
 Location Privacy        None (Raw GPS logged)           Low (Postal code exposed)   High (No GPS used)           Absolute Zero-Knowledge
 GPS Jitter Tolerance    High (Server-side float)        Low (Boundary failure)      N/A (No GPS used)            High (BCH GF(2^4) decoding)
@@ -552,7 +552,7 @@ and engineering gaps:
 
 2.6 PROPOSED APPROACH BASED ON THE LITERATURE SURVEY
 --------------------------------------------------------------------------------
-To bridge these research gaps, Connify synthesizes Bloom filter spatial neighborhood 
+To bridge these research gaps, Unimeshzk synthesizes Bloom filter spatial neighborhood 
 encoding, Galois Field GF(2^4) BCH syndrome generation, TweetNaCl elliptic-curve 
 cryptography, and append-only hash-chained audit ledgers into a unified social platform:
 
@@ -574,7 +574,7 @@ cryptography, and append-only hash-chained audit ledgers into a unified social p
 --------------------------------------------------------------------------------
 The literature survey establishes that traditional social platforms compromise user 
 privacy by relying on centralized raw location collection and premature identity exposure. 
-Connify's SHARP Protocol provides a practical, computationally efficient, zero-knowledge 
+Unimeshzk's SHARP Protocol provides a practical, computationally efficient, zero-knowledge 
 mobile platform that enables safe communication initialization between co-located strangers 
 while protecting user privacy and physical safety, officially deployed on the Google Play Store.
 
@@ -587,7 +587,7 @@ while protecting user privacy and physical safety, officially deployed on the Go
 --------------------------------------------------------------------------------
 System analysis and design defines the functional requirements, architectural 
 topology, data structures, component interactions, and process flows necessary to 
-build the Connify platform. This phase translates theoretical cryptographic specifications 
+build the Unimeshzk platform. This phase translates theoretical cryptographic specifications 
 into an auditable software system architecture for zero-knowledge social discovery.
 
 
@@ -718,26 +718,26 @@ Real-Time Networking    Socket.io 4.8.1 / Client 4.8.1  Bi-Directional WebSocket
 Audio & Media Driver    Expo-AV 15.0.2 / React-Native-Sound Sound Alarm & Call Audio Driver
 Push Notifications      Notifee / Firebase Admin 13.0   Local & Remote Alarm Manager
 Test Suite Runner       Jest 29.7.0 / Node Native Test  Automated Unit & Integration Testing
-Production Store        Google Play Store (`com.connify`)Official Mobile App Distribution Channel
+Production Store        Google Play Store (`com.unimeshzk`)Official Mobile App Distribution Channel
 ====================================================================================================
 
 
 3.7 SYSTEM ARCHITECTURE
 --------------------------------------------------------------------------------
-The Connify platform uses a monorepo architecture comprising the mobile client, 
+The Unimeshzk platform uses a monorepo architecture comprising the mobile client, 
 backend server, web landing page, and cryptographic specifications.
 
 Figure 3.1 illustrates the high-level monorepo architectural topology.
 
 ```
 +-----------------------------------------------------------------------------------+
-|                                 CONNIFY MONOREPO                                  |
+|                                 UNIMESHZK MONOREPO                                  |
 +-----------------------------------------------------------------------------------+
                                           |
      +------------------------------------+-----------------------------------+
      |                                    |                                   |
 +----v--------------------+     +---------v----------------+       +----------v---------+
-| MOBILE CLIENT (Connify) |     | BACKEND SERVER (backend) |       | PROTOCOL SPECS & DOCS|
+| MOBILE CLIENT (Unimeshzk) |     | BACKEND SERVER (backend) |       | PROTOCOL SPECS & DOCS|
 | React Native 0.86 / Expo|     | Fastify 5.10 / Prisma    |       | SHARP Protocol     |
 | TypeScript 5.8 / Zustand|     | MongoDB / Socket.io      |       | Mathematical Specs |
 +---------+---------------+     +---------+----------------+       +--------------------+
@@ -751,7 +751,7 @@ FIGURE 3.1: HIGH-LEVEL MONOREPO SYSTEM ARCHITECTURE DIAGRAM
 The architecture enforces strict decoupling:
 1. Client Layer: Executes high-accuracy GPS capture, spatial quantization, Bloom 
    filter vectorization, BCH GF(2^4) syndrome generation, TweetNaCl digital 
-   signing, and Zustand state updates. Distributed via Google Play Store (`com.connify`).
+   signing, and Zustand state updates. Distributed via Google Play Store (`com.unimeshzk`).
 2. Server Layer: Fastify API routes incoming request envelopes, manages Prisma 
    MongoDB documents (`Device`, `Episode`, `Capsule`, `Outcome`, `AuditLog`, 
    `Profile`), routes Socket.io real-time signals, and maintains the hash-chained 
@@ -796,7 +796,7 @@ FIGURE 3.2: SHARP PROTOCOL ZERO-KNOWLEDGE PROXIMITY HANDSHAKE SEQUENCE
 
 3.9 USE CASE DIAGRAM
 --------------------------------------------------------------------------------
-The primary actors in Connify are:
+The primary actors in Unimeshzk are:
 1. Requester: A user seeking zero-knowledge spatial social discovery or co-presence.
 2. Peer / Helper: A nearby co-located user receiving proximity requests.
 3. System Administrator: An authorized administrative operator monitoring 
@@ -808,7 +808,7 @@ Figure 3.3 provides a textual breakdown of the Use Case Diagram.
 
 ```
                                 +-----------------------------------+
-                                |        CONNIFY PLATFORM           |
+                                |        UNIMESHZK PLATFORM           |
                                 +-----------------------------------+
                                 |                                   |
  [ Requester ] ----(UC-1)-----> | ( Register Hardware Identity )    | <---- [ Peer ]
@@ -824,7 +824,7 @@ Figure 3.3 provides a textual breakdown of the Use Case Diagram.
                     -(UC-10)--> | ( Simulate & Test Chain Healing ) |
                                 +-----------------------------------+
 ```
-FIGURE 3.3: USE CASE DIAGRAM FOR CONNIFY MOBILE PLATFORM
+FIGURE 3.3: USE CASE DIAGRAM FOR UNIMESHZK MOBILE PLATFORM
 
 
 3.10 DATA FLOW DIAGRAM (DFD)
@@ -836,7 +836,7 @@ Figure 3.4 illustrates the top-level context boundary.
 +-----------+    GPS Coordinates, Keypairs, Syndromes    +-----------------+
 | Requester | -----------------------------------------> |                 |
 +-----------+ <----------------------------------------- |                 |
-                 Capsule Tokens, Socket.io Events        |  CONNIFY SYSTEM |
+                 Capsule Tokens, Socket.io Events        |  UNIMESHZK SYSTEM |
                                                          |     (0.0)       |
 +-----------+    Local GPS, BCH Syndrome Decoding        |                 |
 |   Peer    | -----------------------------------------> |                 |
@@ -992,17 +992,17 @@ Profile         lastName                String          Required                
 
 3.13 MODULE DESCRIPTION
 --------------------------------------------------------------------------------
-1. Mobile Cryptographic & SHARP Engine (`Connify/src/utils/sharp.ts`):
+1. Mobile Cryptographic & SHARP Engine (`Unimeshzk/src/utils/sharp.ts`):
    - Responsibilities: GPS grid quantization, FNV-1a hashing, 1024-bit Bloom filter 
      vectorization, BCH(15,7) codeword generation over GF(2^4), 8-bit syndrome 
      extraction, and asymmetric client-side BCH error-correction decoding.
 
-2. Mobile Hardware Security Driver (`Connify/src/services/secureKeyService.ts`):
+2. Mobile Hardware Security Driver (`Unimeshzk/src/services/secureKeyService.ts`):
    - Responsibilities: Ed25519 signature keypair generation via TweetNaCl, key 
      storage inside Android KeyStore / iOS Keychain, biometric gatekeeping, 
      and payload digital signing.
 
-3. Mobile State Stores (`Connify/src/stores/`):
+3. Mobile State Stores (`Unimeshzk/src/stores/`):
    - `authStore.ts`: Manages device identity, public keys, and authentication token state.
    - `episodeStore.ts`: Manages request creation, syndrome state, active matched 
      episodes, and capsule redemptions.
@@ -1011,7 +1011,7 @@ Profile         lastName                String          Required                
    - `rewardStore.ts`: Manages user trust scores and community badges.
    - `themeStore.ts`: Manages dark/light glassmorphic UI design tokens.
 
-4. Mobile Trust & Personal Safety Drivers (`Connify/src/services/`):
+4. Mobile Trust & Personal Safety Drivers (`Unimeshzk/src/services/`):
    - `SirenSoundService.ts`: Controls 115dB multi-tone acoustic alarm playback.
    - `safetyGuardService.ts`: Controls dead-man countdown timer notifications.
    - `voipAudioService.ts`: Handles WebRTC peer connection audio streams.
@@ -1048,7 +1048,7 @@ Primary User Workflow: Zero-Knowledge Proximity Handshake
 
 7.1 LIST OF MODULES
 --------------------------------------------------------------------------------
-The Connify platform implementation is architected as an enterprise-grade full-stack 
+The Unimeshzk platform implementation is architected as an enterprise-grade full-stack 
 monorepo bridging client-side native mobile hardware drivers, mathematical finite field 
 cryptography engines, real-time WebSocket pipelines, and hardened backend microservices. 
 The system decouples sensitive client-side sensor acquisition from centralized communication 
@@ -1070,7 +1070,7 @@ The system is partitioned into eight foundational operational modules:
 --------------------------------------------------------------------------------
 Table 7.1 provides a comprehensive architectural catalog of the core system modules, 
 summarizing their operational scope, execution environments, and representative function 
-signatures and API routes implemented across the codebase (`Connify/src/` and `backend/src/`).
+signatures and API routes implemented across the codebase (`Unimeshzk/src/` and `backend/src/`).
 
 TABLE 7.1: SYSTEM MODULES, FUNCTIONAL DESCRIPTIONS, AND EXAMPLE IMPLEMENTATIONS
 ========================================================================================================================
@@ -1227,7 +1227,7 @@ The Real-Time Communication module coordinates low-latency ephemeral signaling a
 
 7.2.6 Hybrid Online & Offline Mesh Fallback
 --------------------------------------------------------------------------------
-To ensure operational continuity in connectivity-deprived environments, Connify implements 
+To ensure operational continuity in connectivity-deprived environments, Unimeshzk implements 
 a 4-tier network failover topology:
 1. Mode A (Cloud Infrastructure): Standard operation over HTTPS REST and WSS Socket.IO via Fastify 5.
 2. Mode B (Local Wi-Fi Mesh): In crowded venues or basements lacking cellular backhaul, devices 
@@ -1241,7 +1241,7 @@ a 4-tier network failover topology:
    containing user identity, guardian relationship, emergency reason, raw GPS coordinates, and 
    a Google Maps URL (`https://maps.google.com/?q=lat,lng`).
 5. Asynchronous Offline Transaction Queue: `OfflineQueueService.ts` serializes pending actions to 
-   `AsyncStorage` (`CONNIFY_OFFLINE_QUEUE`). Upon reconnection, `flushQueue()` executes queued 
+   `AsyncStorage` (`UNIMESHZK_OFFLINE_QUEUE`). Upon reconnection, `flushQueue()` executes queued 
    transactions chronologically while pruning items exceeding their `maxAge` TTL (e.g., 120 seconds 
    for broadcast drafts).
 
@@ -1293,7 +1293,7 @@ This module enforces zero-trust behavioral safety and cryptographic accountabili
 --------------------------------------------------------------------------------
 Unit testing validated the algorithmic correctness of mathematical primitives, client state 
 machines, cryptographic drivers, and API utilities in isolation. Client-side unit testing was 
-conducted using Jest 29.7.0 (`Connify/__tests__/`), while backend utilities were verified via the 
+conducted using Jest 29.7.0 (`Unimeshzk/__tests__/`), while backend utilities were verified via the 
 Node.js native test runner and `tsx`.
 
 Key verified unit test suites include:
@@ -1416,7 +1416,7 @@ iOS hardware (Target SDK 36 / Android 15+ and iOS 17+):
 
 9.1 EXPERIMENTAL SETUP
 --------------------------------------------------------------------------------
-Empirical validation of the Connify platform was conducted across a multi-tier testbed combining 
+Empirical validation of the Unimeshzk platform was conducted across a multi-tier testbed combining 
 physical hardware, simulated environments, and cloud infrastructure:
 - Mobile Hardware: Physical test devices included Samsung Galaxy S23 (Snapdragon 8 Gen 2, 8 GB RAM, 
   Android 15), Google Pixel 8 (Google Tensor G3, 8 GB RAM, Android 15), and Apple iPhone 14 Pro 
@@ -1433,7 +1433,7 @@ physical hardware, simulated environments, and cloud infrastructure:
 
 9.2 RESULTS
 --------------------------------------------------------------------------------
-The empirical evaluation demonstrated that Connify fulfills all stated functional, security, and performance targets:
+The empirical evaluation demonstrated that Unimeshzk fulfills all stated functional, security, and performance targets:
 - Zero-Knowledge Proximity Accuracy: Under typical GPS drift (5 m - 15 m), client-side BCH(15,7) decoding 
   over GF(2^4) achieved a 100% true-positive match rate between co-located devices, successfully correcting 
   up to 2 bit-errors per block.
@@ -1443,7 +1443,7 @@ The empirical evaluation demonstrated that Connify fulfills all stated functiona
   across a 12.3-second run.
 - Production Store Distribution: The mobile application bundle (`app-release.aab`, 89.9 MB; `app-release.apk`, 
   142.5 MB) was successfully built, signed with 2048-bit RSA keys, and published to the Google Play Store 
-  under package ID `com.connify` targeting Android 15+ (SDK 36).
+  under package ID `com.unimeshzk` targeting Android 15+ (SDK 36).
 - Offline Mesh Resilience: Devices in offline mode successfully queued actions in `AsyncStorage` and 
   synchronized transactions chronologically upon network restoration. When cellular data was disabled, 
   `smsFormatter.ts` generated standardized 5-component alert SMS messages dispatched directly over the carrier network.
@@ -1456,10 +1456,10 @@ location privacy are not mutually exclusive:
 - Resolution of the Privacy-Accuracy Paradox: Prior art relied either on plaintext coordinate streaming 
   to central servers (introducing mass surveillance and stalking risks) or naive coordinate hashing 
   (failing due to sensor jitter). By replacing raw coordinates with Galois Field BCH parity syndromes 
-  and Bloom filter neighborhood vectorization, Connify proves that spatial error-correcting codes can 
+  and Bloom filter neighborhood vectorization, Unimeshzk proves that spatial error-correcting codes can 
   absorb mobile sensor noise without leaking location data.
 - Stranger Trust Governance in Physical Space: Connecting strangers in real-world environments introduces 
-  risks of predatory luring and false distress broadcasts. Connify addresses these vulnerabilities 
+  risks of predatory luring and false distress broadcasts. Unimeshzk addresses these vulnerabilities 
   through hardware-derived Ed25519 identity, velocity caps (>2 broadcasts/10 min), mandatory guardian 
   registration, covert duress PINs (9999), and append-only hash-chained audit ledgers.
 - Computational Efficiency: Syndrome generation in < 3.2 ms and decoding in < 12.8 ms on standard mobile 
@@ -1473,12 +1473,12 @@ location privacy are not mutually exclusive:
 
 10.1 CONCLUSION
 --------------------------------------------------------------------------------
-This project designed, implemented, and empirically validated Connify (Version 4.8.6), a decentralized 
+This project designed, implemented, and empirically validated Unimeshzk (Version 4.8.6), a decentralized 
 zero-knowledge social and communication initialization platform for connecting unknown persons (strangers) 
 in physical proximity. The production application has been deployed on the Google Play Store under package 
-ID `com.connify` (Target SDK 36 / Android 15+).
+ID `com.unimeshzk` (Target SDK 36 / Android 15+).
 
-Connify eliminates the surveillance risks of traditional location-based social networks by introducing the 
+Unimeshzk eliminates the surveillance risks of traditional location-based social networks by introducing the 
 SHARP Protocol. By encoding 9-cell spatial neighborhoods into 1024-bit Bloom filters and extracting BCH(15,7) 
 parity syndromes over finite field arithmetic GF(2^4), the platform enables co-located strangers to discover 
 mutual proximity, correct real-world GPS sensor jitter, and execute mutual cryptographic handshakes without 
@@ -1495,7 +1495,7 @@ The full-stack monorepo combines:
    advertising, standardized offline emergency SMS fallback, and chronological offline queue synchronization.
 
 Empirical verification confirmed 100% test passage across 39 backend integration tests and client Jest 
-suites, proving that Connify establishes an auditable, privacy-preserving standard for spontaneous 
+suites, proving that Unimeshzk establishes an auditable, privacy-preserving standard for spontaneous 
 peer-to-peer social discovery and mutual assistance.
 
 Table 10.1 details the achievement verification matrix for all project objectives.
@@ -1504,9 +1504,9 @@ TABLE 10.1: PROJECT OBJECTIVES ACHIEVEMENT VERIFICATION MATRIX
 ========================================================================================================================
 NO. OBJECTIVE                           IMPLEMENTATION LOCATION                 EVIDENCE / RESULT       STATUS
 ========================================================================================================================
-1   Zero-Knowledge SHARP Protocol       `Connify/src/utils/sharp.ts`            BCH GF(2^4) tests pass  Achieved
-2   Cross-Platform Mobile Application   `Connify/src/` (React Native / Expo)    25 Screens implemented  Achieved
-3   Google Play Store Release           Play Store Listing (`com.connify`)      App published & live    Achieved
+1   Zero-Knowledge SHARP Protocol       `Unimeshzk/src/utils/sharp.ts`            BCH GF(2^4) tests pass  Achieved
+2   Cross-Platform Mobile Application   `Unimeshzk/src/` (React Native / Expo)    25 Screens implemented  Achieved
+3   Google Play Store Release           Play Store Listing (`com.unimeshzk`)      App published & live    Achieved
 4   High-Performance Backend Server     `backend/src/` (Fastify 5.10 / Prisma)  39/39 Integration Pass  Achieved
 5   Hardware Cryptographic Identity     `secureKeyService.ts` & `authStore.ts`  Ed25519 KeyStore bindingAchieved
 6   Hybrid Offline Fallback Stack       `OfflineQueueService.ts`, `smsFormatter`mDNS/TCP/BLE/SMS modulesAchieved
@@ -1541,7 +1541,7 @@ Future development will expand the performance, reach, and decentralized governa
 ================================================================================
 
 
-1) FILE NAME: Connify/src/utils/sharp.ts (PAGE 1)
+1) FILE NAME: Unimeshzk/src/utils/sharp.ts (PAGE 1)
 --------------------------------------------------------------------------------
 // ── Galois Field GF(2^4) Arithmetic for BCH(15,7) Error Correction ─────────
 const GF_ORDER = 15;
@@ -1646,7 +1646,7 @@ export class BloomFilter {
 --------------------------------------------------------------------------------
 
 
-2) FILE NAME: Connify/src/services/secureKeyService.ts (PAGE 2)
+2) FILE NAME: Unimeshzk/src/services/secureKeyService.ts (PAGE 2)
 --------------------------------------------------------------------------------
 import nacl from 'tweetnacl';
 import * as Keychain from 'react-native-keychain';
@@ -1666,7 +1666,7 @@ const stringToBytes = (str: string): Uint8Array => {
   return arr;
 };
 
-const KEYCHAIN_SERVICE = 'connify.ed25519.keypair';
+const KEYCHAIN_SERVICE = 'unimeshzk.ed25519.keypair';
 let cachedKeyPair: { publicKey: Uint8Array; secretKey: Uint8Array } | null = null;
 
 export const secureKeyService = {
@@ -1679,7 +1679,7 @@ export const secureKeyService = {
     cachedKeyPair = pair;
     
     const keyString = `${toHex(pair.publicKey)}:${toHex(pair.secretKey)}`;
-    await Keychain.setGenericPassword('connify_device', keyString, {
+    await Keychain.setGenericPassword('unimeshzk_device', keyString, {
       service: KEYCHAIN_SERVICE,
       accessible: Keychain.ACCESSIBLE.WHEN_UNLOCKED_THIS_DEVICE_ONLY,
     });
@@ -1816,13 +1816,13 @@ export const CapsuleController = {
 --------------------------------------------------------------------------------
 
 
-4) FILE NAME: Connify/src/services/OfflineQueueService.ts (PAGE 4)
+4) FILE NAME: Unimeshzk/src/services/OfflineQueueService.ts (PAGE 4)
 --------------------------------------------------------------------------------
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { AppState } from 'react-native';
 import { connectivityService } from './ConnectivityService';
 
-const QUEUE_STORAGE_KEY = 'CONNIFY_OFFLINE_QUEUE';
+const QUEUE_STORAGE_KEY = 'UNIMESHZK_OFFLINE_QUEUE';
 
 export interface QueuedItem {
   id: string;

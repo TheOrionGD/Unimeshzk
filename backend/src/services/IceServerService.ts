@@ -31,7 +31,7 @@ export class IceServerService {
       // Ephemeral coturn HMAC token (RFC 5766)
       // TTL: 24 hours (86400 seconds)
       const expiry = Math.floor(Date.now() / 1000) + 86400;
-      const username = `${expiry}:${deviceId || 'connify-peer'}`;
+      const username = `${expiry}:${deviceId || 'unimeshzk-peer'}`;
       const hmac = crypto.createHmac('sha1', turnSecret);
       hmac.update(username);
       const credential = hmac.digest('base64');

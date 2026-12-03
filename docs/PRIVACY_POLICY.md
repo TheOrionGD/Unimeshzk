@@ -1,23 +1,23 @@
-# Privacy Policy & Security Charter for Connify Safety Network
+# Privacy Policy & Security Charter for Unimeshzk Safety Network
 
-**Application Name:** Connify ("Connify", "App", "We", "Us", or "Our")  
+**Application Name:** Unimeshzk ("Unimeshzk", "App", "We", "Us", or "Our")  
 **Production Release:** v4.8.6 (Version Code: 35)  
 **Target SDK:** 36 (Android 15+ / API Level 36 Compliant)  
 **Effective Date:** October 26, 2026  
 **Last Updated:** October 26, 2026  
-**Official Portal:** [https://connify-five.vercel.app/](https://connify-five.vercel.app/)  
-**Hosted Policy (Google Sites):** [https://sites.google.com/view/connifyprivacypolicy/home](https://sites.google.com/view/connifyprivacypolicy/home)  
+**Official Portal:** [https://unimeshzk-five.vercel.app/](https://unimeshzk-five.vercel.app/)  
+**Hosted Policy (Google Sites):** [https://sites.google.com/view/unimeshzkprivacypolicy/home](https://sites.google.com/view/unimeshzkprivacypolicy/home)  
 **Contact Email:** `hello.theoriongd@gmail.com`  
 
 ---
 
 ## 1. Overview & Commitment
 
-Welcome to **Connify**, a decentralized Peer-to-Peer (P2P) Emergency Response and Personal Safety Network. Connify is built on zero-knowledge cryptographic principles to empower individuals during safety episodes, medical emergencies, and distress scenarios while safeguarding user privacy.
+Welcome to **Unimeshzk**, a decentralized Peer-to-Peer (P2P) Emergency Response and Personal Safety Network. Unimeshzk is built on zero-knowledge cryptographic principles to empower individuals during safety episodes, medical emergencies, and distress scenarios while safeguarding user privacy.
 
-Connify is engineered to solve the fundamental *Privacy-Accuracy Paradox*: enabling users to request and receive verified emergency assistance and proximity coordination without continuously exposing unblinded geographic coordinates or personal movement histories to central servers or third-party brokers.
+Unimeshzk is engineered to solve the fundamental *Privacy-Accuracy Paradox*: enabling users to request and receive verified emergency assistance and proximity coordination without continuously exposing unblinded geographic coordinates or personal movement histories to central servers or third-party brokers.
 
-By accessing or using Connify, you acknowledge and agree to the data collection, cryptographic processing, and ephemeral storage practices outlined in this Privacy Policy.
+By accessing or using Unimeshzk, you acknowledge and agree to the data collection, cryptographic processing, and ephemeral storage practices outlined in this Privacy Policy.
 
 ---
 
@@ -65,7 +65,7 @@ We **do not** use personal data for targeted advertising, cross-app tracking, or
 
 ## 4. The SHARP Protocol & Zero-Knowledge Architecture
 
-Connify implements the proprietary **SHARP Protocol** (*Selective Hashing & Blinded Proximity Protocol*), establishing a mathematical zero-knowledge privacy boundary between raw mobile sensors and central persistence stores:
+Unimeshzk implements the proprietary **SHARP Protocol** (*Selective Hashing & Blinded Proximity Protocol*), establishing a mathematical zero-knowledge privacy boundary between raw mobile sensors and central persistence stores:
 
 ```
 1. SPATIAL QUANTIZATION: Round GPS (lat, lng) to 3 decimal places -> 3x3 grid neighborhood (9 cells).
@@ -131,7 +131,7 @@ Users can immediately wipe all local data from their device at any time:
 ### C. Permanent Account Deletion via Web Portal (48-Hour SLA)
 In compliance with Google Play Developer Policy, GDPR, and CCPA, you have the right to request full and permanent deletion of your account and all associated server records:
 - Submit your request via our official [**Google Account Deletion Form**](https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC_4IDjllhDg/viewform).
-- Or email our Data Protection Officer directly at `hello.theoriongd@gmail.com` / `privacy@connify.app`.
+- Or email our Data Protection Officer directly at `hello.theoriongd@gmail.com` / `privacy@unimeshzk.app`.
 - Upon verification, all user profile records, server logs, guardian links, and cryptographic device registrations will be permanently purged within **48 hours**.
 
 ---
@@ -147,7 +147,7 @@ In compliance with Google Play Developer Policy, GDPR, and CCPA, you have the ri
 
 ## 10. Children’s Privacy & CSAM Prevention
 
-Connify is intended for general audiences aged 13 and older (or 16 where required by local law). We enforce strict child protection standards:
+Unimeshzk is intended for general audiences aged 13 and older (or 16 where required by local law). We enforce strict child protection standards:
 - **Zero Tolerance for Child Exploitation**: We maintain zero tolerance for Child Sexual Abuse Material (CSAM). Any detected incident results in immediate permanent account termination and referral to the **National Center for Missing & Exploited Children (NCMEC)** and law enforcement.
 - **No Minor Targeted Profiling**: We do not collect behavioral data or display advertisements to minors.
 - **Parental Deletion Inquiries**: Parents or guardians who believe a minor under 13 has registered without consent may email `hello.theoriongd@gmail.com` for immediate record removal.
@@ -158,10 +158,10 @@ Connify is intended for general audiences aged 13 and older (or 16 where require
 
 For questions, feedback, or data privacy requests regarding this Privacy Policy, please contact our Data Protection Officer:
 
-- **Email**: `hello.theoriongd@gmail.com` / `privacy@connify.app`  
-- **Official Portal**: [https://connify-five.vercel.app/](https://connify-five.vercel.app/)  
-- **Hosted Privacy Policy**: [https://sites.google.com/view/connifyprivacypolicy/home](https://sites.google.com/view/connifyprivacypolicy/home)  
-- **GitHub Repository**: [https://github.com/TheOrionGD/Connify-APP](https://github.com/TheOrionGD/Connify-APP)  
+- **Email**: `hello.theoriongd@gmail.com` / `privacy@unimeshzk.app`  
+- **Official Portal**: [https://unimeshzk-five.vercel.app/](https://unimeshzk-five.vercel.app/)  
+- **Hosted Privacy Policy**: [https://sites.google.com/view/unimeshzkprivacypolicy/home](https://sites.google.com/view/unimeshzkprivacypolicy/home)  
+- **GitHub Repository**: [https://github.com/TheOrionGD/Unimeshzk](https://github.com/TheOrionGD/Unimeshzk)  
 - **Account Deletion Portal**: [Google Account Deletion Form](https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC_4IDjllhDg/viewform)  
 
 ---
@@ -172,13 +172,13 @@ Deploy this Privacy Policy as a standalone Web App by copying the following Goog
 
 ```javascript
 /**
- * Connify Safety Network - Google Apps Script Privacy Policy Web App
+ * Unimeshzk Safety Network - Google Apps Script Privacy Policy Web App
  * @OnlyCurrentDoc
  */
 
 function doGet(e) {
   var htmlOutput = HtmlService.createHtmlOutput(getPolicyHtml());
-  htmlOutput.setTitle('Privacy Policy | Connify Safety Network');
+  htmlOutput.setTitle('Privacy Policy | Unimeshzk Safety Network');
   htmlOutput.setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
   return htmlOutput;
 }

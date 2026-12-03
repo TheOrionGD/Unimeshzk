@@ -20,7 +20,7 @@ import {
   FileText,
   X
 } from 'lucide-react';
-import ConnifyLogo from './ConnifyLogo';
+import UnimeshzkLogo from './UnimeshzkLogo';
 import RealQRCode from './RealQRCode';
 
 export default function HeroSection({ onOpenChangelog }) {
@@ -29,11 +29,11 @@ export default function HeroSection({ onOpenChangelog }) {
   const [showQrModal, setShowQrModal] = useState(false);
 
   // Official production release constants & verified GitHub Pages connectivity
-  const githubPagesBase = "https://theoriongd.github.io/Connify-APP";
+  const githubPagesBase = "https://theoriongd.github.io/Unimeshzk";
   const releaseTag = "v4.8.6";
-  const releaseUrl = "https://github.com/TheOrionGD/Connify-APP/releases/tag/v4.8.6";
-  const apkDownloadUrl = "https://github.com/TheOrionGD/Connify-APP/releases/download/v4.8.6/app-release.apk";
-  const aabDownloadUrl = "https://github.com/TheOrionGD/Connify-APP/releases/download/v4.8.6/app-release.aab";
+  const releaseUrl = "https://github.com/TheOrionGD/Unimeshzk/releases/tag/v4.8.6";
+  const apkDownloadUrl = "https://github.com/TheOrionGD/Unimeshzk/releases/download/v4.8.6/app-release.apk";
+  const aabDownloadUrl = "https://github.com/TheOrionGD/Unimeshzk/releases/download/v4.8.6/app-release.aab";
   const downloadLandingPageUrl = `${githubPagesBase}/download.html`;
   const sha256Checksum = "36A9C1FC32CE448F0D2E09497C2904CA2E875368F1B6578C516756097593E589";
   const apkSize = "142.5 MB";
@@ -82,7 +82,7 @@ export default function HeroSection({ onOpenChangelog }) {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '14px', flexWrap: 'wrap' }}>
                 <h1 style={{ fontSize: 'clamp(2.2rem, 4vw, 3.4rem)', fontWeight: 800, letterSpacing: '-0.035em', lineHeight: 1.15 }}>
-                  Get Connify for <br />
+                  Get Unimeshzk for <br />
                   <span style={{ color: '#e11d48' }}>Android & iPhone</span>
                 </h1>
                 
@@ -128,7 +128,7 @@ export default function HeroSection({ onOpenChangelog }) {
               <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginBottom: '20px' }}>
                 <a
                   href={apkDownloadUrl}
-                  download="Connify-v4.8.6-release.apk"
+                  download="Unimeshzk-v4.8.6-release.apk"
                   className="btn btn-primary"
                   style={{
                     padding: '12px 20px',
@@ -153,7 +153,7 @@ export default function HeroSection({ onOpenChangelog }) {
                 {/* AAB Bundle Download */}
                 <a
                   href={aabDownloadUrl}
-                  download="Connify-v4.8.6-release.aab"
+                  download="Unimeshzk-v4.8.6-release.aab"
                   className="btn btn-secondary"
                   style={{
                     padding: '12px 20px',
@@ -179,7 +179,7 @@ export default function HeroSection({ onOpenChangelog }) {
 
                 {/* Google Play Button */}
                 <a
-                  href="https://play.google.com/store/apps/details?id=com.connify"
+                  href="https://play.google.com/store/apps/details?id=com.unimeshzk"
                   target="_blank"
                   rel="noreferrer"
                   className="btn btn-secondary"
@@ -279,7 +279,7 @@ export default function HeroSection({ onOpenChangelog }) {
             <div style={{ marginTop: '8px', fontSize: '0.72rem', color: '#64748b' }}>
               <span>Scans to: </span>
               <span style={{ fontFamily: 'var(--font-mono)', color: '#e11d48', fontWeight: 600 }}>
-                {selectedTab === 'android' ? 'theoriongd.github.io/Connify-APP/download.html' : selectedTab === 'ios' ? 'theoriongd.github.io/Connify-APP/#download' : 'github.com/.../tag/v4.8.6'}
+                {selectedTab === 'android' ? 'theoriongd.github.io/Unimeshzk/download.html' : selectedTab === 'ios' ? 'theoriongd.github.io/Unimeshzk/#download' : 'github.com/.../tag/v4.8.6'}
               </span>
             </div>
 
@@ -659,7 +659,7 @@ export default function HeroSection({ onOpenChangelog }) {
                   3
                 </div>
                 <div>
-                  <div style={{ fontWeight: 700, fontSize: '0.88rem', color: '#0f172a' }}>Open Connify</div>
+                  <div style={{ fontWeight: 700, fontSize: '0.88rem', color: '#0f172a' }}>Open Unimeshzk</div>
                   <p style={{ fontSize: '0.78rem', color: '#64748b', marginTop: '2px' }}>
                     Launch the app and follow the onboarding steps.
                   </p>
@@ -693,11 +693,11 @@ export default function HeroSection({ onOpenChangelog }) {
             </div>
           </div>
 
-          {/* Bottom Card 3: Why Connify? + Dual Smartphone Mockup */}
+          {/* Bottom Card 3: Why Unimeshzk? + Dual Smartphone Mockup */}
           <div className="glass-card" style={{ padding: '24px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', overflow: 'hidden', position: 'relative' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px' }}>
               <Heart size={18} color="#e11d48" />
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#0f172a' }}>Why Connify?</h3>
+              <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#0f172a' }}>Why Unimeshzk?</h3>
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1.2fr) minmax(0, 0.95fr)', gap: '16px', alignItems: 'center' }}>
@@ -786,7 +786,7 @@ export default function HeroSection({ onOpenChangelog }) {
                     }}>
                       C
                     </div>
-                    <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.65rem' }}>Connify</div>
+                    <div style={{ color: '#ffffff', fontWeight: 800, fontSize: '0.65rem' }}>Unimeshzk</div>
                     <div style={{ color: '#94a3b8', fontSize: '0.45rem', marginTop: '2px' }}>Secure. Private.<br/>Always Connected.</div>
                   </div>
 
@@ -915,7 +915,7 @@ export default function HeroSection({ onOpenChangelog }) {
             </div>
 
             <h3 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#0f172a', marginBottom: '8px' }}>
-              Scan to Download Connify
+              Scan to Download Unimeshzk
             </h3>
             <p style={{ fontSize: '0.84rem', color: '#64748b', marginBottom: '20px' }}>
               Point your smartphone camera at this QR code to open the GitHub Pages download station and download the Android APK.
@@ -942,7 +942,7 @@ export default function HeroSection({ onOpenChangelog }) {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', width: '100%' }}>
               <a
                 href={apkDownloadUrl}
-                download="Connify-v4.8.6-release.apk"
+                download="Unimeshzk-v4.8.6-release.apk"
                 className="btn btn-primary"
                 style={{
                   width: '100%',
@@ -959,7 +959,7 @@ export default function HeroSection({ onOpenChangelog }) {
 
               <a
                 href={aabDownloadUrl}
-                download="Connify-v4.8.6-release.aab"
+                download="Unimeshzk-v4.8.6-release.aab"
                 className="btn btn-secondary"
                 style={{
                   width: '100%',

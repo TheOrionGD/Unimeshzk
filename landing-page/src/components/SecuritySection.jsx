@@ -65,7 +65,7 @@ export default function SecuritySection() {
             <span className="highlight">Stranger Trust Paradox</span>
           </h2>
           <p className="section-subtitle">
-            How do you summon nearby strangers without malicious actors using the system to lure victims? Connify combines hardware keystores, behavioral risk engines, and mathematical audit ledgers.
+            How do you summon nearby strangers without malicious actors using the system to lure victims? Unimeshzk combines hardware keystores, behavioral risk engines, and mathematical audit ledgers.
           </p>
         </div>
 

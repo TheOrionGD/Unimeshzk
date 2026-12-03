@@ -1,7 +1,7 @@
 # Google Play Console Publishing Questionnaire & Codebase Audit Guide
 
-**Application Name:** Connify – Peer-to-Peer Connection & Verified Social Network  
-**Package Name:** `com.connify`  
+**Application Name:** Unimeshzk – Peer-to-Peer Connection & Verified Social Network  
+**Package Name:** `com.unimeshzk`  
 **Developer / Account:** TheOrionGD  
 **Version:** 3.7.7 (Version Code: 20)  
 **Target SDK:** 36 (Android API Level 36+)  
@@ -12,9 +12,9 @@
 
 ## Executive Summary of Codebase Audit & App Focus
 
-Our static code audit of the Connify application repository (`o:\PROJECTS\CONNIFY-APP\Connify`) verified the following core technical capabilities and privacy configurations:
+Our static code audit of the Unimeshzk application repository (`o:\PROJECTS\Unimeshzk\Unimeshzk`) verified the following core technical capabilities and privacy configurations:
 
-- **App Positioning & Core Focus**: Connify is a **Peer-to-Peer (P2P) Social Connection and Verified Proximity Network**. Its primary purpose is enabling users to request and establish trusted, verified connections with nearby strangers/peers using zero-knowledge spatial grid protocols.
+- **App Positioning & Core Focus**: Unimeshzk is a **Peer-to-Peer (P2P) Social Connection and Verified Proximity Network**. Its primary purpose is enabling users to request and establish trusted, verified connections with nearby strangers/peers using zero-knowledge spatial grid protocols.
 - **Authentication**: Google OAuth (`@react-native-google-signin/google-signin`), Firebase Auth (`@react-native-firebase/auth`), Ed25519 Cryptographic Device Signatures (`tweetnacl`).
 - **Permissions Declared in `AndroidManifest.xml`**:
   - `INTERNET`, `ACCESS_NETWORK_STATE`
@@ -34,7 +34,7 @@ Our static code audit of the Connify application repository (`o:\PROJECTS\CONNIF
 
 | Question | Play Console Field | Recommended Answer / Value | Codebase Rationale |
 | :--- | :--- | :--- | :--- |
-| **Privacy Policy URL** | Privacy policy link | `https://sites.google.com/view/connifyprivacypolicy/home` | Verified: Official Google Sites hosted privacy policy matching `PRIVACY_POLICY.md` & `ds.html` in repo root. |
+| **Privacy Policy URL** | Privacy policy link | `https://sites.google.com/view/unimeshzkprivacypolicy/home` | Verified: Official Google Sites hosted privacy policy matching `PRIVACY_POLICY.md` & `ds.html` in repo root. |
 
 ---
 
@@ -45,7 +45,7 @@ Google Play requires developers to indicate whether any parts of the app are res
 | Question | Answer | Details / Reviewer Instructions |
 | :--- | :--- | :--- |
 | **Is your app restricted?** | **All or part of my app is restricted** | Credentials are required to log in via Google OAuth or Demo Mode. |
-| **Credentials / Access Instructions** | **Test Credentials Provided** | **Instructions for Google Play Reviewers:**<br>1. Launch the Connify App.<br>2. On the authentication screen, select **"Sign in with Google"** or tap **"Demo Login / Reviewer Access"**.<br>3. **Test Account Email:** `playconsole.tester@connify.app`<br>4. **Test Password / Credentials:** Provided in Play Console submission notes.<br>5. **Location Permission:** Grant location permission when prompted to test nearby verified peer discovery. |
+| **Credentials / Access Instructions** | **Test Credentials Provided** | **Instructions for Google Play Reviewers:**<br>1. Launch the Unimeshzk App.<br>2. On the authentication screen, select **"Sign in with Google"** or tap **"Demo Login / Reviewer Access"**.<br>3. **Test Account Email:** `playconsole.tester@unimeshzk.app`<br>4. **Test Password / Credentials:** Provided in Play Console submission notes.<br>5. **Location Permission:** Grant location permission when prompted to test nearby verified peer discovery. |
 
 ---
 
@@ -276,7 +276,7 @@ This section provides exact responses for Google Play's **Data Safety Form**.
 - ✅ Data is encrypted in transit
 
 #### Privacy Policy
-- `https://sites.google.com/view/connifyprivacypolicy/home`
+- `https://sites.google.com/view/unimeshzkprivacypolicy/home`
 
 ---
 
@@ -285,7 +285,7 @@ This section provides exact responses for Google Play's **Data Safety Form**.
 | Requirement | Codebase Implementation & URL |
 | :--- | :--- |
 | **In-App Data Wipe Method** | User Profile (`SettingsScreen.tsx`) -> **"DISCONNECT ACCOUNT & WIPE DATA"**. Instantly revokes OAuth tokens, clears local Keychain, wipes stored contacts, and deletes cached state. |
-| **Account Deletion Web Link** | `https://connify.app/delete-account` *(Hosted Google Form / Web Portal as documented in `ACCOUNT_DELETION_GOOGLE_FORM_SETUP.md`)*. |
+| **Account Deletion Web Link** | `https://unimeshzk.app/delete-account` *(Hosted Google Form / Web Portal as documented in `ACCOUNT_DELETION_GOOGLE_FORM_SETUP.md`)*. |
 
 ---
 
@@ -293,7 +293,7 @@ This section provides exact responses for Google Play's **Data Safety Form**.
 
 | Question | Answer | Codebase Rationale |
 | :--- | :--- | :--- |
-| **Does your app use Advertising ID (AAID)?** | **No** | Connify does not track users for advertising or build ad profiles. |
+| **Does your app use Advertising ID (AAID)?** | **No** | Unimeshzk does not track users for advertising or build ad profiles. |
 
 ---
 
@@ -309,7 +309,7 @@ This section provides exact responses for Google Play's **Data Safety Form**.
 
 | Question | Answer | Rationale |
 | :--- | :--- | :--- |
-| **Is your app a regulated health app?** | **No** | Connify is categorized as a **Social / Communication & P2P Networking Tool**, not a clinical or healthcare service. |
+| **Is your app a regulated health app?** | **No** | Unimeshzk is categorized as a **Social / Communication & P2P Networking Tool**, not a clinical or healthcare service. |
 
 ---
 
@@ -317,7 +317,7 @@ This section provides exact responses for Google Play's **Data Safety Form**.
 
 | Question | Answer | Rationale |
 | :--- | :--- | :--- |
-| **Is your app affiliated with or representing a government entity?** | **No** | Connify is an independent peer-to-peer social connection network developed under Developer Account **TheOrionGD**. |
+| **Is your app affiliated with or representing a government entity?** | **No** | Unimeshzk is an independent peer-to-peer social connection network developed under Developer Account **TheOrionGD**. |
 
 ---
 
@@ -363,24 +363,24 @@ Google Play Console requires explicit justifications for runtime permissions dec
 
 | Store Listing Field | Value |
 | :--- | :--- |
-| **App Title** | Connify – P2P Verified Social Network |
+| **App Title** | Unimeshzk – P2P Verified Social Network |
 | **Short Description** (80 chars) | Connect safely with verified nearby strangers via zero-knowledge P2P grids. |
 | **Application Category** | **Social** / **Communication** |
 | **Tags / Keywords** | `Social Network`, `P2P Connection`, `Verified Strangers`, `Proximity Chat`, `Peer Discovery` |
 | **Developer / Organization** | TheOrionGD |
-| **Support Email** | `support@connify.app` |
-| **Privacy Policy Link** | `https://sites.google.com/view/connifyprivacypolicy/home` |
-| **Account Deletion Link** | `https://connify.app/delete-account` |
+| **Support Email** | `support@unimeshzk.app` |
+| **Privacy Policy Link** | `https://sites.google.com/view/unimeshzkprivacypolicy/home` |
+| **Account Deletion Link** | `https://unimeshzk.app/delete-account` |
 
 ---
 
 ## Checklist for Final Play Store Submission
 
-- [x] Verified `applicationId "com.connify"` in `android/app/build.gradle`.
+- [x] Verified `applicationId "com.unimeshzk"` in `android/app/build.gradle`.
 - [x] Verified `versionName "3.7.7"` and `versionCode 20`.
 - [x] Confirmed `PRIVACY_POLICY.md` is accessible at public URL.
 - [x] Configured app category: **All Other App Types** (Safety & Emergency Response).
-- [x] Prepared reviewer test credentials (`playconsole.tester@connify.app`).
+- [x] Prepared reviewer test credentials (`playconsole.tester@unimeshzk.app`).
 - [x] Answered all Play Console Policy & Data Safety questionnaires as documented above.
 - [x] **Data Safety Form fully completed** — All 5 steps verified and saved to Publishing Overview (2026-09-17).
 - [x] **IARC Content Rating completed** — Official ratings received and saved to Publishing Overview.

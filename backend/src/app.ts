@@ -51,7 +51,7 @@ export function buildApp(): FastifyInstance {
   app.get('/', async () => {
     return {
       success: true,
-      message: 'Connify Zero-Trust Backend Protocol Running 🚀',
+      message: 'Unimeshzk Zero-Trust Backend Protocol Running 🚀',
       version: '1.0.0',
     };
   });

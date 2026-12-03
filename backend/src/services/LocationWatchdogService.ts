@@ -178,7 +178,7 @@ export class LocationWatchdogService {
               'api-key': env.BREVO_API_KEY,
             },
             body: JSON.stringify({
-              sender: { name: 'Connify Watchdog', email: 'alerts@connify.app' },
+              sender: { name: 'Unimeshzk Watchdog', email: 'alerts@unimeshzk.app' },
               to: [{ email: g.email, name: g.fullName }],
               subject: subject,
               htmlContent: `<p>${message.replace(/\\n/g, '<br>')}</p>`,
@@ -250,7 +250,7 @@ export class LocationWatchdogService {
               'api-key': env.BREVO_API_KEY,
             },
             body: JSON.stringify({
-              sender: { name: 'Connify Watchdog', email: 'alerts@connify.app' },
+              sender: { name: 'Unimeshzk Watchdog', email: 'alerts@unimeshzk.app' },
               to: [{ email: g.email, name: g.fullName }],
               subject: subject,
               htmlContent: `<p>${message.replace(/\\n/g, '<br>')}</p>`,

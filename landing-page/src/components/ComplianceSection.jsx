@@ -17,7 +17,7 @@ export default function ComplianceSection({ onOpenDeletionModal }) {
   const [deletionSimulated, setDeletionSimulated] = useState(false);
 
   const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSfpvdZDBVlvi1_kyUPvEkOzU1XRKyc2pq8gPkxC_4IDjllhDg/viewform";
-  const googleSitesPrivacyUrl = "https://sites.google.com/view/connifyprivacypolicy/home";
+  const googleSitesPrivacyUrl = "https://sites.google.com/view/unimeshzkprivacypolicy/home";
 
   const handleSimulatePurge = (e) => {
     e.preventDefault();

@@ -63,7 +63,7 @@ export default function MutualAidSection() {
             <span className="highlight">Peer-to-Peer Safety Mesh</span>
           </h2>
           <p className="section-subtitle">
-            From everyday flat-tire assistance and companion night walks to urgent medical crises, Connify turns strangers in physical proximity into an ad-hoc safety and mutual aid network.
+            From everyday flat-tire assistance and companion night walks to urgent medical crises, Unimeshzk turns strangers in physical proximity into an ad-hoc safety and mutual aid network.
           </p>
         </div>
 
@@ -201,7 +201,7 @@ export default function MutualAidSection() {
               <span style={{ color: '#ff4d6d' }}>Bluetooth Mesh + Satellite SMS Takes Over.</span>
             </h3>
             <p style={{ fontSize: '0.92rem', color: '#a1a1aa', lineHeight: 1.6, marginBottom: '20px' }}>
-              During natural disasters, riots, subway tunnels, or network shutdowns, cellular towers go silent. Connify devices automatically form a multi-hop Bluetooth Low Energy (BLE) Mesh network. Alerts hop seamlessly from phone to phone until reaching an connected device or formatting an encrypted SMS payload.
+              During natural disasters, riots, subway tunnels, or network shutdowns, cellular towers go silent. Unimeshzk devices automatically form a multi-hop Bluetooth Low Energy (BLE) Mesh network. Alerts hop seamlessly from phone to phone until reaching an connected device or formatting an encrypted SMS payload.
             </p>
             <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.84rem' }}>

@@ -4,10 +4,10 @@ import QRCode from 'qrcode';
 /**
  * Real, Mathematically Scannable QR Code Generator Component
  * Uses High Error Correction (H, ~30% recovery) so camera scanners decode instantly
- * even with the central Connify brand badge.
+ * even with the central Unimeshzk brand badge.
  */
 export default function RealQRCode({ 
-  value = "https://theoriongd.github.io/Connify-APP/download.html", 
+  value = "https://theoriongd.github.io/Unimeshzk/download.html", 
   size = 196,
   showLogo = true 
 }) {
@@ -66,7 +66,7 @@ export default function RealQRCode({
         <div style={{ fontSize: '0.75rem', color: '#94a3b8' }}>Generating QR...</div>
       )}
 
-      {/* Center Connify Red Logo Emblem */}
+      {/* Center Unimeshzk Red Logo Emblem */}
       {showLogo && qrDataUrl && (
         <div style={{
           position: 'absolute',

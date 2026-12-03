@@ -1,6 +1,6 @@
 # ==============================================================================
-# Connify Monorepo Root .gitignore
-# Covers: React Native (Connify), Next.js (admin-portal), Node/TS (backend), 
+# Unimeshzk Monorepo Root .gitignore
+# Covers: React Native (Unimeshzk), Next.js (admin-portal), Node/TS (backend), 
 #         Prisma, Firebase, IDEs, and OS-specific files.
 # ==============================================================================
 
@@ -54,7 +54,7 @@ docs/Unique/custom_invented_algorithm_code.txt
 *firebase*.json
 *service-account*.json
 *adminsdk*.json
-connify-2026-firebase-adminsdk-fbsvc-0ac0df4f28.json
+unimeshzk-2026-firebase-adminsdk-fbsvc-0ac0df4f28.json
 
 # Private keys and certificates
 *.pem
@@ -232,7 +232,7 @@ env/
 *.apk
 
 # Keystores
-Connify/android/app/connify-release-key*
+Unimeshzk/android/app/unimeshzk-release-key*
 *.jks
 *.keystore
 

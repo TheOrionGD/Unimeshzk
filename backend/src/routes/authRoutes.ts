@@ -8,14 +8,14 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
   const brevoApiKey = env.BREVO_API_KEY;
   const smtpUser = env.SMTP_USER || 'godfrey.cs23@krct.ac.in';
 
-  const subject = '🔒 [CONNIFY] Emergency Security Verification OTP Code';
+  const subject = '🔒 [UNIMESHZK] Emergency Security Verification OTP Code';
   const htmlContent = `
     <!DOCTYPE html>
     <html lang="en">
     <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Connify Security Verification</title>
+      <title>Unimeshzk Security Verification</title>
       <style>
         @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
       </style>
@@ -33,7 +33,7 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
                     <tr>
                       <td align="left">
                         <div style="font-family: 'Orbitron', sans-serif; font-size: 20px; font-weight: 800; color: #ffffff; letter-spacing: 2px;">
-                          <span style="color: #e11d48;">CONNIFY</span> <span style="font-size: 11px; color: #06b6d4; font-family: 'Space Grotesk', sans-serif; border: 1px solid #06b6d4; padding: 2px 8px; border-radius: 4px; vertical-align: middle; margin-left: 6px;">SAFETY MESH</span>
+                          <span style="color: #e11d48;">UNIMESHZK</span> <span style="font-size: 11px; color: #06b6d4; font-family: 'Space Grotesk', sans-serif; border: 1px solid #06b6d4; padding: 2px 8px; border-radius: 4px; vertical-align: middle; margin-left: 6px;">SAFETY MESH</span>
                         </div>
                       </td>
                       <td align="right">
@@ -53,7 +53,7 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
                     Authentication OTP Code
                   </h1>
                   <p style="font-size: 14px; line-height: 22px; color: #94a3b8; margin: 0 0 24px 0;">
-                    You are completing emergency profile verification on the <strong style="color: #ffffff;">Connify Offline Mesh Network</strong>. Use the 7-digit One-Time Password below to complete your authentication.
+                    You are completing emergency profile verification on the <strong style="color: #ffffff;">Unimeshzk Offline Mesh Network</strong>. Use the 7-digit One-Time Password below to complete your authentication.
                   </p>
 
                   <!-- High Impact OTP Box -->
@@ -78,7 +78,7 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
                             🛡️ DO NOT SHARE
                           </div>
                           <div style="font-size: 11px; color: #94a3b8; line-height: 16px;">
-                            Connify staff will never request this OTP code via phone call or SMS.
+                            Unimeshzk staff will never request this OTP code via phone call or SMS.
                           </div>
                         </div>
                       </td>
@@ -96,7 +96,7 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
                   </table>
 
                   <p style="font-size: 12px; color: #64748b; margin: 0; line-height: 18px;">
-                    If you did not initiate this email verification request, please change your credentials immediately or contact Connify Incident Support.
+                    If you did not initiate this email verification request, please change your credentials immediately or contact Unimeshzk Incident Support.
                   </p>
                 </td>
               </tr>
@@ -105,7 +105,7 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
               <tr>
                 <td style="background: #0f111a; padding: 20px 32px; border-top: 1px solid rgba(255, 255, 255, 0.08); text-align: center;">
                   <div style="font-family: 'Space Grotesk', sans-serif; font-size: 11px; font-weight: 600; color: #94a3b8; margin-bottom: 6px;">
-                    CONNIFY DECENTRALIZED SAFETY & EMERGENCY PROTOCOL
+                    UNIMESHZK DECENTRALIZED SAFETY & EMERGENCY PROTOCOL
                   </div>
                   <div style="font-size: 10px; color: #475569;">
                     End-to-End Cryptographic Zero-Trust Protocol • Render Cloud Node v2.4
@@ -131,7 +131,7 @@ async function sendOtpEmailHelper(toEmail: string, otp: string): Promise<boolean
           'api-key': brevoApiKey,
         },
         body: JSON.stringify({
-          sender: { name: 'Connify Safety System', email: smtpUser },
+          sender: { name: 'Unimeshzk Safety System', email: smtpUser },
           to: [{ email: toEmail }],
           subject: subject,
           htmlContent: htmlContent,

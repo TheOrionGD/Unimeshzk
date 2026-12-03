@@ -1,5 +1,5 @@
 /**
- * Shared domain types for the Connify episode/capsule state machine.
+ * Shared domain types for the Unimeshzk episode/capsule state machine.
  */
 
 export type EpisodeStatus =

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import ConnifyLogo from './ConnifyLogo';
+import UnimeshzkLogo from './UnimeshzkLogo';
 import { Download, ShieldCheck, Menu, X, ArrowUpRight } from 'lucide-react';
 
 export default function Navbar({ onOpenDeletionModal }) {
@@ -64,7 +64,7 @@ export default function Navbar({ onOpenDeletionModal }) {
               boxShadow: '0 2px 8px rgba(225, 29, 72, 0.12)',
             }}
           >
-            <ConnifyLogo size={32} />
+            <UnimeshzkLogo size={32} />
           </div>
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -76,7 +76,7 @@ export default function Navbar({ onOpenDeletionModal }) {
                   color: '#0f172a',
                 }}
               >
-                Connify
+                Unimeshzk
               </span>
               <span
                 style={{
@@ -185,7 +185,7 @@ export default function Navbar({ onOpenDeletionModal }) {
         {/* Right CTA Actions */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <a
-            href="https://github.com/TheOrionGD/Connify-APP"
+            href="https://github.com/TheOrionGD/Unimeshzk"
             target="_blank"
             rel="noreferrer"
             className="btn btn-secondary"
@@ -211,7 +211,7 @@ export default function Navbar({ onOpenDeletionModal }) {
             }}
           >
             <Download size={16} />
-            <span>Get Connify</span>
+            <span>Get Unimeshzk</span>
           </a>
 
           {/* Mobile hamburger button */}

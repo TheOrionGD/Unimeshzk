@@ -64,7 +64,7 @@ export default function ProtocolSection() {
               <span style={{ color: '#e11d48' }}>Galois Field GF(2⁴) Spatial Matching</span>
             </h3>
             <p style={{ fontSize: '0.92rem', color: '#475569', lineHeight: 1.65, marginBottom: '16px' }}>
-              Connify does not send your raw <code style={{ color: '#e11d48', background: '#fff1f2', padding: '2px 6px', borderRadius: '4px' }}>(lat, lng)</code> to any central server. Instead, it quantizes coordinates into a 9-cell spatial neighborhood, converts them into a 1024-bit Bloom filter, and computes <strong>BCH(15,7)</strong> error-correcting syndromes.
+              Unimeshzk does not send your raw <code style={{ color: '#e11d48', background: '#fff1f2', padding: '2px 6px', borderRadius: '4px' }}>(lat, lng)</code> to any central server. Instead, it quantizes coordinates into a 9-cell spatial neighborhood, converts them into a 1024-bit Bloom filter, and computes <strong>BCH(15,7)</strong> error-correcting syndromes.
             </p>
             <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.84rem', fontWeight: 600, color: '#0f172a' }}>
@@ -200,7 +200,7 @@ export default function ProtocolSection() {
                 </h3>
               </div>
               <p style={{ fontSize: '0.85rem', color: '#64748b', marginTop: '4px' }}>
-                Drag the slider to introduce GPS drift and see why traditional SHA-256 breaks while Connify SHARP succeeds.
+                Drag the slider to introduce GPS drift and see why traditional SHA-256 breaks while Unimeshzk SHARP succeeds.
               </p>
             </div>
 
@@ -269,7 +269,7 @@ export default function ProtocolSection() {
               </p>
             </div>
 
-            {/* Connify SHARP Protocol Box */}
+            {/* Unimeshzk SHARP Protocol Box */}
             <div style={{
               background: '#ffffff',
               borderRadius: '16px',
@@ -278,7 +278,7 @@ export default function ProtocolSection() {
               boxShadow: '0 4px 12px rgba(225, 29, 72, 0.05)'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
-                <span style={{ fontWeight: 700, fontSize: '0.92rem', color: '#0f172a' }}>Connify SHARP GF(2⁴) BCH(15,7)</span>
+                <span style={{ fontWeight: 700, fontSize: '0.92rem', color: '#0f172a' }}>Unimeshzk SHARP GF(2⁴) BCH(15,7)</span>
                 {sharpMatch ? (
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', color: '#e11d48', fontSize: '0.75rem', fontWeight: 700, background: '#fff1f2', padding: '2px 8px', borderRadius: '6px' }}>
                     <CheckCircle2 size={13} /> SYNCHRONIZED ({jitterMeters}m drift corrected)

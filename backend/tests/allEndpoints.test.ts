@@ -114,7 +114,7 @@ describe('All Backend Endpoints Integration Test Suite', () => {
       assert.strictEqual(res.statusCode, 200);
       const json = res.json();
       assert.strictEqual(json.success, true);
-      assert.ok(json.message.includes('Connify'));
+      assert.ok(json.message.includes('Unimeshzk'));
     });
 
     it('GET /favicon.ico -> Returns 204 No Content', async () => {

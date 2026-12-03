@@ -1,5 +1,5 @@
 /**
- * KeyService — Ed25519 JWT signing and verification for Connify.
+ * KeyService — Ed25519 JWT signing and verification for Unimeshzk.
  *
  * Uses `jose` (RFC-standard JOSE library) for Ed25519 operations.
  * Keys are loaded from environment variables in PEM format.

@@ -30,7 +30,7 @@ describe('VoIP Call Signaling Socket Events', () => {
   let currentCallId: string;
 
   before(async () => {
-    process.env.MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/connify-call-test';
+    process.env.MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/unimeshzk-call-test';
     process.env.JWT_SECRET = 'test-secret-call-key-1234567890123456';
     await connectDB();
     await initKeys();
